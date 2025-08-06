@@ -10,7 +10,7 @@
 - `style` : 코드 포맷팅, 세미콜론 누락 등
 - `docs` : 문서 작업
 
-# 변수 & 함수 작명 규칙
+# ✏️ 변수 & 함수 작명 규칙
 - Component → `PascalCase`
 - Function → `camelCase`
 - Classname → `kebab-case`
