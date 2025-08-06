@@ -1,0 +1,4 @@
+- Component → `PascalCase`
+- Function → `camelCase`
+- Classname → `kebab-case`
+- Routing → `/kebab-case`
