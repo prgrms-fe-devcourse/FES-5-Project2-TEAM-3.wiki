@@ -1,6 +1,5 @@
 <h2>📝 서비스 이름</h2>
-<hr>
-<h3><strong>OTTogether</strong> : 영화와 드라마를 <strong>어디서 볼 수 있는지</strong> 찾고, <strong>함께 이야기 나눌 수 있는 공간</strong></h3>
+OTTogether: 영화와 드라마를 어디서 볼 수 있는지 찾고, 함께 이야기 나눌 수 있는 공간
 <h2>🧩 문제 정의</h2>
 <hr>
 <ul>
