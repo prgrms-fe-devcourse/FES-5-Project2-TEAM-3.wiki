@@ -2,8 +2,7 @@
 
 ```
 project-root/
-├── public/
-│   └── assets/                # 공개 정적 파일 (favicon, 디폴트 이미지 등)
+├── public/             # 공개 정적 파일 (favicon, 디폴트 이미지 등)
 ├── src/
 │   ├── assets/                # 내부 이미지, 아이콘 등 리소스
 │   ├── router/                # 라우팅 관련 설정
